@@ -1,0 +1,12 @@
+.star-rating{
+    text-align: center;
+    background-color: black;
+}
+
+.active{
+    color: lightgoldenrodyellow;
+}
+
+.inactive{
+    color: black;
+}
